@@ -1,0 +1,74 @@
+[
+  {
+    "id": "prod-1",
+    "name": "Torneira Monocomando Cozinha Gourmet com Bica Flexível",
+    "category": "Torneiras",
+    "price": 289.9,
+    "promoPrice": 229.9,
+    "installments": "3x de R$ 76,63 sem juros",
+    "image": "/assets/images/banner-cozinha.jpg",
+    "badge": "acabamento premium",
+    "description": "Praticidade e elegância para sua bancada de cozinha. Bica articulada com duplo jato (spray e concentrado), corpo em latão nobre e cartucho cerâmico de 500 mil ciclos.",
+    "active": true
+  },
+  {
+    "id": "prod-2",
+    "name": "Chuveiro Ducha Quadrada Articulada Alto Padrão",
+    "category": "Chuveiros",
+    "price": 349.9,
+    "promoPrice": 279.9,
+    "installments": "3x de R$ 93,30 sem juros",
+    "image": "/assets/images/banner-chuveiros.jpg",
+    "badge": "alta durabilidade",
+    "description": "Banho mais confortável e relaxante. Jato linear com economia de água, bicos autolimpantes de silicone e acabamento preto fosco/cromo de alto padrão.",
+    "active": true
+  },
+  {
+    "id": "prod-3",
+    "name": "Torneira de Bancada Monocomando Black Matte Luxo",
+    "category": "Torneiras",
+    "price": 249.9,
+    "promoPrice": 199.9,
+    "installments": "3x de R$ 66,63 sem juros",
+    "image": "/assets/images/banner-torneiras.jpg",
+    "badge": "design exclusivo",
+    "description": "Beleza, tecnologia e funcionalidade em um só produto. Controle preciso de vazão e temperatura monocomando com pintura eletrostática resistente a manchas.",
+    "active": true
+  },
+  {
+    "id": "prod-4",
+    "name": "Ralo Oculto Inteligente Inox Anti-Odor e Anti-Inseto",
+    "category": "Ralos",
+    "price": 119.9,
+    "promoPrice": 89.9,
+    "installments": "2x de R$ 44,95 sem juros",
+    "image": "/assets/images/banner-ralos.jpg",
+    "badge": "inox 304",
+    "description": "Design e eficiência em cada detalhe. Tampa reversível para encaixe do próprio piso/porcelanato, com válvula de fecho automático anti-odor e retenção de resíduos.",
+    "active": true
+  },
+  {
+    "id": "prod-5",
+    "name": "Cuba Pia de Cozinha Inox Gourmet Escovada com Acessórios",
+    "category": "Pias & Cubas",
+    "price": 589.9,
+    "promoPrice": 469.9,
+    "installments": "4x de R$ 117,47 sem juros",
+    "image": "/assets/images/banner-destaque-geral.jpg",
+    "badge": "aço escovado",
+    "description": "Aço inox 304 com manta antirruído e revestimento anti-condensação. Inclui tábua de corte, cesto escorredor e dosador de detergente integrado.",
+    "active": true
+  },
+  {
+    "id": "prod-6",
+    "name": "Kit Acessórios para Banheiro Inox Premium (5 Peças)",
+    "category": "Acessórios",
+    "price": 199.9,
+    "promoPrice": 159.9,
+    "installments": "3x de R$ 53,30 sem juros",
+    "image": "/assets/images/banner-banheiro.jpg",
+    "badge": "kit completo",
+    "description": "Organização, estilo e praticidade para seu banheiro. Acompanha toalheiro de barra, toalheiro de rosto, papeleira com tampa, cabide e saboneteira.",
+    "active": true
+  }
+]

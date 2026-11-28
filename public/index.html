@@ -1,0 +1,2002 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nantes Metais & Acabamentos | Torneiras, Pias, Chuveiros e Cozinha</title>
+    <meta name="description" content="Loja Online - qualidade e agilidade que seu lar merece! Torneiras gourmet monocomando, chuveiros de alto padrão, pias e cubas em inox, ralos modernos e acessórios para banheiro. Enviamos para todo o Brasil. Atacado e Varejo. Peça seu orçamento sem custo.">
+    
+    <!-- Google Fonts: Cormorant Garamond (Editorial Serif) & Jost (Clean UI) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="icon" type="image/svg+xml" href="/assets/images/nantes-monogram.svg">
+
+    <style>
+        :root {
+            --color-navy: #1F3350;
+            --color-dark-navy: #0e1b2c;
+            --color-grafite: #43484D;
+            --color-latao: #B08D57;
+            --color-latao-hover: #9a7846;
+            --color-aco: #B9BCC2;
+            --color-marfim: #F7F6F2;
+            --color-white: #FFFFFF;
+            
+            --font-display: 'Cormorant Garamond', Georgia, serif;
+            --font-ui: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
+            
+            --transition-smooth: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+            --shadow-subtle: 0 4px 20px rgba(31, 51, 80, 0.06);
+            --shadow-hover: 0 12px 32px rgba(31, 51, 80, 0.12);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--color-marfim);
+            color: var(--color-grafite);
+            font-family: var(--font-ui);
+            font-size: 15px;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 32px;
+        }
+
+        /* Top Announcement Bar */
+        .top-bar {
+            background: var(--color-dark-navy);
+            color: #d1d5db;
+            font-size: 12px;
+            font-weight: 500;
+            letter-spacing: 0.06em;
+            text-align: center;
+            padding: 10px 16px;
+            border-bottom: 1px solid rgba(176, 141, 87, 0.3);
+        }
+
+        .top-bar strong {
+            color: var(--color-latao);
+            font-weight: 600;
+        }
+
+        .top-bar a {
+            color: #38bdf8;
+            text-decoration: underline;
+            margin-left: 8px;
+            font-weight: 600;
+        }
+
+        .top-bar a:hover {
+            color: #7dd3fc;
+        }
+
+        /* Header Navigation */
+        header {
+            background: var(--color-marfim);
+            border-bottom: 1px solid rgba(185, 188, 194, 0.35);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            transition: var(--transition-smooth);
+        }
+
+        header.scrolled {
+            background: rgba(247, 246, 242, 0.97);
+            backdrop-filter: blur(12px);
+            box-shadow: var(--shadow-subtle);
+        }
+
+        .nav-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .brand-logo svg, .brand-logo img {
+            height: 40px;
+            width: auto;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 13.5px;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+            color: var(--color-navy);
+            position: relative;
+            padding-bottom: 4px;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0%;
+            height: 1.5px;
+            background: var(--color-latao);
+            transition: var(--transition-smooth);
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .action-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: var(--color-navy);
+            padding: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            border-radius: 50%;
+            transition: var(--transition-smooth);
+        }
+
+        .action-btn:hover {
+            color: var(--color-latao);
+            background: rgba(176, 141, 87, 0.08);
+            transform: translateY(-1px);
+        }
+
+        .badge-count {
+            position: absolute;
+            top: 2px;
+            right: 0px;
+            background: var(--color-latao);
+            color: #ffffff;
+            font-size: 10.5px;
+            font-weight: 700;
+            min-width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 4px;
+            box-shadow: 0 2px 6px rgba(176, 141, 87, 0.4);
+        }
+
+        /* Hero Section */
+        .hero-section {
+            padding: 70px 0 90px;
+            overflow: hidden;
+            position: relative;
+            background: linear-gradient(180deg, rgba(247, 246, 242, 1) 0%, rgba(238, 237, 230, 0.5) 100%);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 1fr;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .hero-content {
+            max-width: 540px;
+        }
+
+        .hero-kicker {
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--color-latao);
+            margin-bottom: 18px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .hero-kicker::before {
+            content: '';
+            width: 24px;
+            height: 1.5px;
+            background: var(--color-latao);
+        }
+
+        .hero-title {
+            font-family: var(--font-display);
+            font-size: clamp(3rem, 5.2vw, 4.4rem);
+            font-weight: 500;
+            line-height: 1.06;
+            color: var(--color-navy);
+            margin-bottom: 24px;
+            letter-spacing: -0.01em;
+        }
+
+        .hero-title span {
+            color: var(--color-latao);
+            font-style: italic;
+        }
+
+        .hero-desc {
+            font-size: 1.05rem;
+            color: var(--color-grafite);
+            line-height: 1.7;
+            margin-bottom: 36px;
+            font-weight: 400;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: var(--color-navy);
+            color: #ffffff;
+            padding: 15px 34px;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            border-radius: 2px;
+            border: 1px solid var(--color-navy);
+            transition: var(--transition-smooth);
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .btn-primary:hover {
+            background: #142337;
+            border-color: #142337;
+            box-shadow: 0 8px 24px rgba(31, 51, 80, 0.22);
+            transform: translateY(-2px);
+        }
+
+        .btn-latao {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: var(--color-latao);
+            color: #ffffff;
+            padding: 15px 32px;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            border-radius: 2px;
+            border: 1px solid var(--color-latao);
+            transition: var(--transition-smooth);
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .btn-latao:hover {
+            background: var(--color-latao-hover);
+            border-color: var(--color-latao-hover);
+            box-shadow: 0 8px 24px rgba(176, 141, 87, 0.3);
+            transform: translateY(-2px);
+        }
+
+        /* Hexagonal Masking Visual */
+        .hexagon-container {
+            position: relative;
+            width: 100%;
+            max-width: 480px;
+            aspect-ratio: 1 / 1.15;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hexagon-shape {
+            width: 100%;
+            height: 100%;
+            clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+            background: var(--color-navy);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 20px 40px rgba(31, 51, 80, 0.25);
+            transition: var(--transition-smooth);
+        }
+
+        .hexagon-shape img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .hexagon-container:hover .hexagon-shape img {
+            transform: scale(1.06);
+        }
+
+        /* Categories Quick Strip */
+        .category-strip {
+            padding: 24px 0;
+            border-top: 1px solid rgba(185, 188, 194, 0.35);
+            border-bottom: 1px solid rgba(185, 188, 194, 0.35);
+            background: var(--color-marfim);
+        }
+
+        .category-strip-inner {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 36px;
+            flex-wrap: wrap;
+        }
+
+        .cat-strip-item {
+            font-size: 12.5px;
+            font-weight: 600;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--color-grafite);
+            cursor: pointer;
+            padding: 6px 4px;
+            position: relative;
+            transition: var(--transition-smooth);
+        }
+
+        .cat-strip-item:hover,
+        .cat-strip-item.active {
+            color: var(--color-navy);
+        }
+
+        .cat-strip-item::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 1.5px;
+            background: var(--color-latao);
+            transition: var(--transition-smooth);
+        }
+
+        .cat-strip-item:hover::after,
+        .cat-strip-item.active::after {
+            width: 100%;
+        }
+
+        /* Section: Mais Procurados (Hexagon Grid) */
+        .showcase-section {
+            padding: 90px 0 70px;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            margin-bottom: 46px;
+        }
+
+        .section-title {
+            font-family: var(--font-display);
+            font-size: clamp(2.2rem, 3.8vw, 3rem);
+            font-weight: 500;
+            color: var(--color-navy);
+            letter-spacing: -0.01em;
+        }
+
+        .section-link {
+            font-size: 13.5px;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+            color: var(--color-grafite);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .section-link:hover {
+            color: var(--color-navy);
+            transform: translateX(4px);
+        }
+
+        /* Product Hexagon Grid */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 32px;
+        }
+
+        .product-card {
+            text-align: left;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-hex-wrapper {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 1 / 1.15;
+            margin-bottom: 18px;
+        }
+
+        .product-hex {
+            width: 100%;
+            height: 100%;
+            clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+            background: var(--color-navy);
+            overflow: hidden;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition-smooth);
+        }
+
+        .product-hex img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .product-card:hover .product-hex img {
+            transform: scale(1.08);
+        }
+
+        /* Quick Action Overlay */
+        .product-quick-add {
+            position: absolute;
+            bottom: 14px;
+            left: 50%;
+            transform: translateX(-50%) translateY(20px);
+            opacity: 0;
+            background: rgba(31, 51, 80, 0.95);
+            color: #ffffff;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 9px 20px;
+            border-radius: 2px;
+            border: none;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: var(--transition-smooth);
+            z-index: 5;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+        }
+
+        .product-card:hover .product-quick-add {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        .product-quick-add:hover {
+            background: var(--color-latao);
+        }
+
+        .product-badge-tag {
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--color-latao);
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        .product-title {
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--color-grafite);
+            margin-bottom: 6px;
+            line-height: 1.4;
+            transition: var(--transition-smooth);
+        }
+
+        .product-card:hover .product-title {
+            color: var(--color-navy);
+        }
+
+        .product-price {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--color-navy);
+        }
+
+        .product-installments {
+            font-size: 11.5px;
+            color: #71717a;
+            margin-top: 2px;
+            display: block;
+        }
+
+        /* Category Banners Showcase Section */
+        .lines-showcase-section {
+            padding: 80px 0;
+            background: #ffffff;
+            border-top: 1px solid rgba(185, 188, 194, 0.35);
+            border-bottom: 1px solid rgba(185, 188, 194, 0.35);
+        }
+
+        .lines-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .line-card {
+            position: relative;
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: var(--shadow-subtle);
+            cursor: pointer;
+            aspect-ratio: 1 / 1;
+            transition: var(--transition-smooth);
+            border: 1px solid rgba(185, 188, 194, 0.4);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            text-decoration: none;
+        }
+
+        .line-card img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .line-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--color-latao);
+        }
+
+        .line-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .line-card-overlay {
+            position: relative;
+            z-index: 2;
+            padding: 24px;
+            background: linear-gradient(180deg, rgba(14, 27, 44, 0) 0%, rgba(14, 27, 44, 0.88) 100%);
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .line-card-badge {
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--color-latao);
+        }
+
+        .line-card-title {
+            font-family: var(--font-display);
+            font-size: 1.6rem;
+            font-weight: 500;
+            line-height: 1.15;
+            color: #ffffff;
+        }
+
+        .line-card-cta {
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #38bdf8;
+            margin-top: 6px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        /* Full Width Wide Promo Banner */
+        .wide-promo-section {
+            padding: 80px 0;
+            background: var(--color-dark-navy);
+            position: relative;
+            overflow: hidden;
+            color: #ffffff;
+        }
+
+        .wide-promo-container {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            align-items: center;
+            gap: 48px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .wide-promo-content h2 {
+            font-family: var(--font-display);
+            font-size: clamp(2.4rem, 4vw, 3.5rem);
+            font-weight: 500;
+            line-height: 1.12;
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+
+        .wide-promo-content h2 span {
+            color: #38bdf8;
+        }
+
+        .wide-promo-content p {
+            font-size: 1.1rem;
+            color: #cbd5e1;
+            line-height: 1.7;
+            margin-bottom: 32px;
+        }
+
+        .wide-promo-perks {
+            display: flex;
+            gap: 28px;
+            flex-wrap: wrap;
+            margin-bottom: 36px;
+        }
+
+        .perk-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 13.5px;
+            font-weight: 500;
+            color: #e2e8f0;
+        }
+
+        .perk-item svg {
+            color: var(--color-latao);
+            width: 20px;
+            height: 20px;
+        }
+
+        .wide-promo-img-wrap {
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(185, 188, 194, 0.2);
+        }
+
+        /* Trust / Assurance Bar */
+        .trust-bar {
+            background: var(--color-navy);
+            color: var(--color-marfim);
+            padding: 26px 0;
+        }
+
+        .trust-grid {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            gap: 20px;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+
+        .trust-item {
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            text-transform: lowercase;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .trust-item svg {
+            width: 19px;
+            height: 19px;
+            color: var(--color-latao);
+        }
+
+        /* Dynamic Catalog Section */
+        .catalog-section {
+            padding: 90px 0;
+        }
+
+        .catalog-filters {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 44px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            background: var(--color-white);
+            border: 1px solid var(--color-aco);
+            color: var(--color-grafite);
+            padding: 9px 24px;
+            border-radius: 20px;
+            font-size: 12.5px;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--color-navy);
+            border-color: var(--color-navy);
+            color: #ffffff;
+            box-shadow: 0 4px 14px rgba(31, 51, 80, 0.15);
+        }
+
+        /* Editorial Brand Manifest Section */
+        .manifest-section {
+            padding: 90px 0;
+            background: var(--color-white);
+            border-top: 1px solid rgba(185, 188, 194, 0.35);
+            border-bottom: 1px solid rgba(185, 188, 194, 0.35);
+        }
+
+        .manifest-grid {
+            display: grid;
+            grid-template-columns: 1.25fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .manifest-text {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            line-height: 1.35;
+            color: var(--color-navy);
+            font-weight: 400;
+            letter-spacing: -0.01em;
+        }
+
+        .manifest-highlight {
+            color: var(--color-latao);
+            font-style: italic;
+        }
+
+        .manifest-card {
+            border: 1px solid var(--color-aco);
+            padding: 36px;
+            background: var(--color-marfim);
+            border-radius: 4px;
+            box-shadow: var(--shadow-subtle);
+        }
+
+        .manifest-card h4 {
+            font-size: 11.5px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--color-latao);
+            margin-bottom: 18px;
+            font-weight: 600;
+        }
+
+        .manifest-card ul {
+            list-style: none;
+        }
+
+        .manifest-card li {
+            font-size: 14px;
+            color: var(--color-grafite);
+            margin-bottom: 14px;
+            position: relative;
+            padding-left: 22px;
+            line-height: 1.55;
+        }
+
+        .manifest-card li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: var(--color-latao);
+            font-weight: 600;
+        }
+
+        /* Shopping Bag Slide-Over Drawer */
+        .bag-drawer-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(15, 28, 45, 0.65);
+            backdrop-filter: blur(4px);
+            z-index: 1000;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition-smooth);
+        }
+
+        .bag-drawer-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .bag-drawer {
+            position: fixed;
+            top: 0;
+            right: -460px;
+            width: 100%;
+            max-width: 440px;
+            height: 100%;
+            background: var(--color-marfim);
+            box-shadow: -10px 0 35px rgba(0, 0, 0, 0.2);
+            z-index: 1001;
+            display: flex;
+            flex-direction: column;
+            transition: right 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .bag-drawer.active {
+            right: 0;
+        }
+
+        .bag-header {
+            padding: 24px 28px;
+            border-bottom: 1px solid rgba(185, 188, 194, 0.4);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .bag-header h3 {
+            font-family: var(--font-display);
+            font-size: 1.7rem;
+            font-weight: 500;
+            color: var(--color-navy);
+        }
+
+        .bag-close {
+            background: none;
+            border: none;
+            font-size: 26px;
+            cursor: pointer;
+            color: var(--color-grafite);
+            line-height: 1;
+        }
+
+        .bag-body {
+            flex: 1;
+            overflow-y: auto;
+            padding: 24px 28px;
+        }
+
+        .bag-item {
+            display: flex;
+            gap: 16px;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid rgba(185, 188, 194, 0.3);
+            align-items: center;
+        }
+
+        .bag-item-img {
+            width: 68px;
+            height: 76px;
+            clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+            background: var(--color-navy);
+            flex-shrink: 0;
+        }
+
+        .bag-item-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .bag-item-info {
+            flex: 1;
+        }
+
+        .bag-item-title {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--color-navy);
+            margin-bottom: 4px;
+            line-height: 1.35;
+        }
+
+        .bag-item-price {
+            font-size: 13.5px;
+            font-weight: 600;
+            color: var(--color-latao);
+        }
+
+        .bag-item-remove {
+            background: none;
+            border: none;
+            font-size: 11.5px;
+            color: #ef4444;
+            cursor: pointer;
+            text-decoration: underline;
+            margin-top: 6px;
+            display: block;
+        }
+
+        .bag-footer {
+            padding: 24px 28px;
+            background: #ffffff;
+            border-top: 1px solid rgba(185, 188, 194, 0.4);
+        }
+
+        .bag-total-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 18px;
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--color-navy);
+        }
+
+        .bag-total-price {
+            font-size: 1.35rem;
+            color: var(--color-navy);
+            font-weight: 700;
+        }
+
+        /* Customer Auth Modal */
+        .auth-modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(15, 28, 45, 0.65);
+            backdrop-filter: blur(5px);
+            z-index: 1002;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .auth-modal-card {
+            background: var(--color-marfim);
+            border-radius: 4px;
+            border: 1px solid var(--color-aco);
+            max-width: 460px;
+            width: 100%;
+            overflow: hidden;
+            box-shadow: 0 24px 50px rgba(0, 0, 0, 0.25);
+            animation: modalFadeIn 0.25s ease-out;
+        }
+
+        @keyframes modalFadeIn {
+            from { opacity: 0; transform: translateY(14px) scale(0.98); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        .auth-modal-header {
+            padding: 22px 28px;
+            border-bottom: 1px solid rgba(185, 188, 194, 0.4);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .auth-modal-header h3 {
+            font-family: var(--font-display);
+            font-size: 1.6rem;
+            color: var(--color-navy);
+        }
+
+        .auth-tab-btn {
+            flex: 1;
+            padding: 14px;
+            border: none;
+            background: transparent;
+            font-family: var(--font-ui);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            color: var(--color-grafite);
+            cursor: pointer;
+            border-bottom: 2px solid transparent;
+            transition: var(--transition-smooth);
+        }
+
+        .auth-tab-btn.active {
+            color: var(--color-navy);
+            border-bottom-color: var(--color-navy);
+            background: rgba(31, 51, 80, 0.04);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 13px 16px;
+            border: 1px solid var(--color-aco);
+            border-radius: 2px;
+            background: #ffffff;
+            font-family: var(--font-ui);
+            font-size: 14px;
+            color: var(--color-navy);
+            margin-bottom: 16px;
+            outline: none;
+            transition: var(--transition-smooth);
+        }
+
+        .form-control:focus {
+            border-color: var(--color-navy);
+            box-shadow: 0 0 0 3px rgba(31, 51, 80, 0.1);
+        }
+
+        /* Search Modal */
+        .search-modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(15, 28, 45, 0.7);
+            backdrop-filter: blur(6px);
+            z-index: 1003;
+            display: none;
+            padding: 40px 20px;
+        }
+
+        .search-modal-card {
+            max-width: 680px;
+            width: 100%;
+            margin: 0 auto;
+            background: var(--color-marfim);
+            border-radius: 4px;
+            border: 1px solid var(--color-aco);
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .search-input-wrap {
+            padding: 24px;
+            border-bottom: 1px solid rgba(185, 188, 194, 0.4);
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            background: #ffffff;
+        }
+
+        .search-input-wrap input {
+            flex: 1;
+            border: none;
+            outline: none;
+            font-family: var(--font-ui);
+            font-size: 1.15rem;
+            color: var(--color-navy);
+        }
+
+        .search-results-list {
+            max-height: 400px;
+            overflow-y: auto;
+            padding: 16px 24px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--color-marfim);
+            padding: 90px 0 40px;
+            border-top: 1px solid rgba(185, 188, 194, 0.4);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 60px;
+            margin-bottom: 60px;
+        }
+
+        .footer-brand p {
+            max-width: 360px;
+            font-size: 13.5px;
+            line-height: 1.7;
+            color: var(--color-grafite);
+            margin-top: 18px;
+        }
+
+        .footer-col h5 {
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--color-navy);
+            margin-bottom: 22px;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col li {
+            margin-bottom: 12px;
+        }
+
+        .footer-col a {
+            font-size: 13.5px;
+            color: var(--color-grafite);
+        }
+
+        .footer-col a:hover {
+            color: var(--color-navy);
+            padding-left: 4px;
+        }
+
+        .footer-bottom {
+            padding-top: 26px;
+            border-top: 1px solid rgba(185, 188, 194, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 12.5px;
+            color: #8e959d;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        /* Toast notification */
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--color-navy);
+            color: #ffffff;
+            padding: 15px 26px;
+            border-radius: 3px;
+            font-size: 13.5px;
+            font-weight: 500;
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+            z-index: 2000;
+            transform: translateY(100px);
+            opacity: 0;
+            transition: var(--transition-smooth);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-left: 4px solid var(--color-latao);
+        }
+
+        .toast.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* Responsive Media Queries */
+        @media (max-width: 1024px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 50px;
+                text-align: center;
+            }
+            .hero-content {
+                margin: 0 auto;
+            }
+            .hero-kicker {
+                justify-content: center;
+            }
+            .hero-actions {
+                justify-content: center;
+            }
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 24px;
+            }
+            .lines-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .wide-promo-container {
+                grid-template-columns: 1fr;
+                gap: 36px;
+                text-align: center;
+            }
+            .wide-promo-perks {
+                justify-content: center;
+            }
+            .manifest-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .container {
+                padding: 0 20px;
+            }
+            .hero-title {
+                font-size: 2.7rem;
+            }
+            .lines-grid {
+                grid-template-columns: 1fr;
+            }
+            .category-strip-inner {
+                gap: 18px;
+            }
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 14px;
+            }
+            .product-title {
+                font-size: 13.5px;
+            }
+            .product-price {
+                font-size: 14.5px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="top-bar">
+        <strong>Loja Online</strong> - qualidade e agilidade que seu lar merece! &nbsp;&bull;&nbsp; <strong>Enviamos para todo o Brasil</strong> &nbsp;&bull;&nbsp; <strong>Atacado e Varejo</strong> &nbsp;&bull;&nbsp; <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20sem%20custo%20para%20acabamentos." target="_blank">Peça seu orçamento sem custo &rarr;</a>
+    </div>
+
+    <!-- Header Navigation -->
+    <header id="main-header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <!-- Official Logo -->
+                <a href="./index.html" class="brand-logo" aria-label="Nantes Metais e Acessórios">
+                    <img src="/assets/images/nantes-metais-logo.png" alt="Nantes Metais e Acessórios" style="height: 56px; width: auto; object-fit: contain;">
+                </a>
+
+                <!-- Nav Links -->
+                <ul class="nav-links">
+                    <li><a href="javascript:void(0)" onclick="filterCategory('Torneiras')">Torneiras</a></li>
+                    <li><a href="javascript:void(0)" onclick="filterCategory('Chuveiros')">Chuveiros</a></li>
+                    <li><a href="javascript:void(0)" onclick="filterCategory('Pias & Cubas')">Pias & Cubas</a></li>
+                    <li><a href="javascript:void(0)" onclick="filterCategory('Cozinha')">Cozinha</a></li>
+                    <li><a href="javascript:void(0)" onclick="filterCategory('Ralos')">Ralos</a></li>
+                    <li><a href="javascript:void(0)" onclick="filterCategory('Acessórios')">Acessórios</a></li>
+                    <li><a href="#sobre" onclick="scrollToManifest()">Sobre</a></li>
+                </ul>
+
+                <!-- Action Buttons: Search, Account, Bag (NO admin button!) -->
+                <div class="nav-actions">
+                    <button class="action-btn" onclick="openSearchModal()" title="Buscar produtos">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    </button>
+                    <button class="action-btn" onclick="toggleBagDrawer()" title="Sacola de Orçamento">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                        <span class="badge-count" id="cart-counter">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section: Quiet Luxury Home Finishes -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-grid">
+                <!-- Text Area -->
+                <div class="hero-content">
+                    <span class="hero-kicker">Nantes Metais & Acabamentos</span>
+                    <h1 class="hero-title">Qualidade e agilidade que seu <span>lar merece.</span></h1>
+                    <p class="hero-desc">Torneiras monocomando gourmet, cubas em inox, chuveiros de alto padrão e ralos modernos. Atacado e varejo com fornecimento direto para sua obra ou reforma.</p>
+                    <div class="hero-actions">
+                        <a href="#catalogo" class="btn-primary" onclick="scrollToCatalog()">Ver Acabamentos</a>
+                        <a href="https://wa.me/5511999999999?text=Ol%C3%A1%20Nantes%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20sem%20custo." target="_blank" class="btn-latao">Pedir Orçamento sem Custo</a>
+                    </div>
+                </div>
+
+                <!-- Hexagonal Hero Visual with Banner Destaque Geral -->
+                <div class="hero-visual">
+                    <div class="hexagon-container">
+                        <div class="hexagon-shape">
+                            <img src="/assets/images/banner-destaque-geral.jpg" alt="Acabamentos de Alta Qualidade Nantes">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Quick Strip -->
+    <div class="category-strip">
+        <div class="container">
+            <div class="category-strip-inner">
+                <span class="cat-strip-item active" onclick="filterCategory('')">TODOS</span>
+                <span class="cat-strip-item" onclick="filterCategory('Torneiras')">TORNEIRAS</span>
+                <span class="cat-strip-item" onclick="filterCategory('Chuveiros')">CHUVEIROS</span>
+                <span class="cat-strip-item" onclick="filterCategory('Pias & Cubas')">PIAS & CUBAS</span>
+                <span class="cat-strip-item" onclick="filterCategory('Cozinha')">COZINHA</span>
+                <span class="cat-strip-item" onclick="filterCategory('Ralos')">RALOS MODERNOS</span>
+                <span class="cat-strip-item" onclick="filterCategory('Acessórios')">ACESSÓRIOS</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section: Mais Procurados (Hexagonal Grid from Provided Mockup) -->
+    <section class="showcase-section">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="hero-kicker" style="margin-bottom: 6px;">Destaques em Acabamentos</span>
+                    <h2 class="section-title">Mais procurados</h2>
+                </div>
+                <a href="#catalogo" class="section-link" onclick="scrollToCatalog()">ver tudo &rarr;</a>
+            </div>
+
+            <!-- Hexagonal Products 4-Col Grid -->
+            <div class="product-grid" id="featured-grid">
+                <!-- Product 1: Torneira Cozinha Gourmet -->
+                <div class="product-card">
+                    <div class="product-hex-wrapper">
+                        <div class="product-hex">
+                            <img src="/assets/images/banner-cozinha.jpg" alt="Torneira Gourmet Monocomando Bica Flexível">
+                        </div>
+                        <button class="product-quick-add" onclick="addToCart('prod-1', 'Torneira Monocomando Gourmet Flexível', 229.90, '/assets/images/banner-cozinha.jpg')">
+                            Adicionar ao Orçamento
+                        </button>
+                    </div>
+                    <span class="product-badge-tag">acabamento premium</span>
+                    <h3 class="product-title">Torneira Gourmet com Bica Flexível Duplo Jato</h3>
+                    <div class="product-price">R$ 229,90</div>
+                    <span class="product-installments">3x de R$ 76,63 sem juros</span>
+                </div>
+
+                <!-- Product 2: Chuveiro Alto Padrão -->
+                <div class="product-card">
+                    <div class="product-hex-wrapper">
+                        <div class="product-hex">
+                            <img src="/assets/images/banner-chuveiros.jpg" alt="Chuveiro Ducha Quadrada Articulada">
+                        </div>
+                        <button class="product-quick-add" onclick="addToCart('prod-2', 'Chuveiro Ducha Quadrada Alto Padrão', 279.90, '/assets/images/banner-chuveiros.jpg')">
+                            Adicionar ao Orçamento
+                        </button>
+                    </div>
+                    <span class="product-badge-tag">alta durabilidade</span>
+                    <h3 class="product-title">Chuveiro Ducha Quadrada Articulada Luxo</h3>
+                    <div class="product-price">R$ 279,90</div>
+                    <span class="product-installments">3x de R$ 93,30 sem juros</span>
+                </div>
+
+                <!-- Product 3: Torneira Bancada Black Matte -->
+                <div class="product-card">
+                    <div class="product-hex-wrapper">
+                        <div class="product-hex">
+                            <img src="/assets/images/banner-torneiras.jpg" alt="Torneira Monocomando Black Matte">
+                        </div>
+                        <button class="product-quick-add" onclick="addToCart('prod-3', 'Torneira Monocomando Black Matte', 199.90, '/assets/images/banner-torneiras.jpg')">
+                            Adicionar ao Orçamento
+                        </button>
+                    </div>
+                    <span class="product-badge-tag">design exclusivo</span>
+                    <h3 class="product-title">Torneira Bancada Monocomando Black Matte</h3>
+                    <div class="product-price">R$ 199,90</div>
+                    <span class="product-installments">3x de R$ 66,63 sem juros</span>
+                </div>
+
+                <!-- Product 4: Ralo Oculto Inox Inteligente -->
+                <div class="product-card">
+                    <div class="product-hex-wrapper">
+                        <div class="product-hex">
+                            <img src="/assets/images/banner-ralos.jpg" alt="Ralo Oculto Inox Inteligente">
+                        </div>
+                        <button class="product-quick-add" onclick="addToCart('prod-4', 'Ralo Oculto Inox Inteligente', 89.90, '/assets/images/banner-ralos.jpg')">
+                            Adicionar ao Orçamento
+                        </button>
+                    </div>
+                    <span class="product-badge-tag">inox 304 anti-odor</span>
+                    <h3 class="product-title">Ralo Oculto Inteligente Inox Anti-Odor</h3>
+                    <div class="product-price">R$ 89,90</div>
+                    <span class="product-installments">2x de R$ 44,95 sem juros</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Visual Showcase: Displaying All User Banners -->
+    <section class="lines-showcase-section">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="hero-kicker" style="margin-bottom: 6px;">Coleções & Ambientes</span>
+                    <h2 class="section-title">Nossas Linhas de Acabamentos</h2>
+                </div>
+            </div>
+
+            <div class="lines-grid">
+                <!-- Line 1: Torneiras -->
+                <div class="line-card" onclick="filterCategory('Torneiras')">
+                    <img src="/assets/images/banner-torneiras.jpg" alt="Torneiras Premium Nantes">
+                    <div class="line-card-overlay">
+                        <span class="line-card-badge">Tecnologia & Beleza</span>
+                        <h3 class="line-card-title">Torneiras Premium</h3>
+                        <span class="line-card-cta">Explorar linha &rarr;</span>
+                    </div>
+                </div>
+
+                <!-- Line 2: Chuveiros -->
+                <div class="line-card" onclick="filterCategory('Chuveiros')">
+                    <img src="/assets/images/banner-chuveiros.jpg" alt="Chuveiros de Alto Padrão Nantes">
+                    <div class="line-card-overlay">
+                        <span class="line-card-badge">Conforto & Relaxamento</span>
+                        <h3 class="line-card-title">Chuveiros de Alto Padrão</h3>
+                        <span class="line-card-cta">Explorar linha &rarr;</span>
+                    </div>
+                </div>
+
+                <!-- Line 3: Cozinha -->
+                <div class="line-card" onclick="filterCategory('Cozinha')">
+                    <img src="/assets/images/banner-cozinha.jpg" alt="Itens para Cozinha Nantes">
+                    <div class="line-card-overlay">
+                        <span class="line-card-badge">Praticidade Gourmet</span>
+                        <h3 class="line-card-title">Itens para Cozinha</h3>
+                        <span class="line-card-cta">Explorar linha &rarr;</span>
+                    </div>
+                </div>
+
+                <!-- Line 4: Ralos -->
+                <div class="line-card" onclick="filterCategory('Ralos')">
+                    <img src="/assets/images/banner-ralos.jpg" alt="Ralos Modernos Nantes">
+                    <div class="line-card-overlay">
+                        <span class="line-card-badge">Eficiência & Design</span>
+                        <h3 class="line-card-title">Ralos Modernos</h3>
+                        <span class="line-card-cta">Explorar linha &rarr;</span>
+                    </div>
+                </div>
+
+                <!-- Line 5: Acessórios Banheiro -->
+                <div class="line-card" onclick="filterCategory('Acessórios')">
+                    <img src="/assets/images/banner-banheiro.jpg" alt="Acessórios para Banheiro Nantes">
+                    <div class="line-card-overlay">
+                        <span class="line-card-badge">Estilo & Praticidade</span>
+                        <h3 class="line-card-title">Acessórios para Banheiro</h3>
+                        <span class="line-card-cta">Explorar linha &rarr;</span>
+                    </div>
+                </div>
+
+                <!-- Line 6: Pias & Cubas Inox -->
+                <div class="line-card" onclick="filterCategory('Pias & Cubas')">
+                    <img src="/assets/images/banner-destaque-geral.jpg" alt="Pias e Cubas Gourmet Nantes">
+                    <div class="line-card-overlay">
+                        <span class="line-card-badge">Aço Inox Escovado</span>
+                        <h3 class="line-card-title">Pias & Cubas Gourmet</h3>
+                        <span class="line-card-cta">Explorar linha &rarr;</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Width Wide Promo Banner (Incorporating the horizontal banner image) -->
+    <section class="wide-promo-section">
+        <div class="container">
+            <div class="wide-promo-container">
+                <div class="wide-promo-content">
+                    <span class="hero-kicker" style="color: var(--color-latao); margin-bottom: 12px;">Fornecimento Direto</span>
+                    <h2>Qualidade e agilidade que <span>seu lar merece.</span></h2>
+                    <p>Materiais e acessórios para casa, direto para você ou sua construtora. Soluções completas com garantia e atendimento personalizado.</p>
+                    <div class="wide-promo-perks">
+                        <div class="perk-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+                            <span>Envio para todo o Brasil</span>
+                        </div>
+                        <div class="perk-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                            <span>Atacado e Varejo</span>
+                        </div>
+                        <div class="perk-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                            <span>Compra 100% Segura</span>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20sem%20custo." target="_blank" class="btn-latao">
+                        Peça seu orçamento sem custo &rarr;
+                    </a>
+                </div>
+
+                <div class="wide-promo-img-wrap">
+                    <img src="/assets/images/banner-desktop-hero.jpg" alt="Nantes Loja Online Banner">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust / Assurance Bar -->
+    <div class="trust-bar">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                    <span>enviamos para todo o brasil</span>
+                </div>
+                <div class="trust-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                    <span>atacado e varejo</span>
+                </div>
+                <div class="trust-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    <span>metais de alta durabilidade</span>
+                </div>
+                <div class="trust-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                    <span>peça seu orçamento sem custo</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dynamic Catalog Section (Connected to Node.js REST API & Local JSON) -->
+    <section class="catalog-section" id="catalogo">
+        <div class="container">
+            <div class="section-header" style="justify-content: center; text-align: center; margin-bottom: 28px;">
+                <div>
+                    <span class="hero-kicker" style="margin-bottom: 6px; justify-content: center;">Catálogo Selecionado</span>
+                    <h2 class="section-title">Todos os Acabamentos</h2>
+                </div>
+            </div>
+
+            <!-- Category Filter Buttons -->
+            <div class="catalog-filters">
+                <button class="filter-btn active" onclick="filterCatalogCategory('')">Todos</button>
+                <button class="filter-btn" onclick="filterCatalogCategory('Torneiras')">Torneiras</button>
+                <button class="filter-btn" onclick="filterCatalogCategory('Chuveiros')">Chuveiros</button>
+                <button class="filter-btn" onclick="filterCatalogCategory('Pias & Cubas')">Pias & Cubas</button>
+                <button class="filter-btn" onclick="filterCatalogCategory('Cozinha')">Cozinha</button>
+                <button class="filter-btn" onclick="filterCatalogCategory('Ralos')">Ralos Modernos</button>
+                <button class="filter-btn" onclick="filterCatalogCategory('Acessórios')">Acessórios</button>
+            </div>
+
+            <!-- Dynamic Product Hexagonal Grid -->
+            <div class="product-grid" id="catalog-products-grid">
+                <!-- Rendered dynamically by script -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Editorial Brand Manifest Section (Matching Brand Manual) -->
+    <section class="manifest-section" id="sobre">
+        <div class="container">
+            <div class="manifest-grid">
+                <div>
+                    <span class="hero-kicker">Conceito e Engenharia</span>
+                    <p class="manifest-text">
+                        O hexágono do monograma simboliza a geometria e o acabamento perfeito: remete ao corte, à usinagem e à <span class="manifest-highlight">precisão de cada acabamento</span>.
+                    </p>
+                    <p style="margin-top: 20px; color: var(--color-grafite); line-height: 1.75; font-size: 15px;">
+                        Navy e grafite carregam a solidez dos materiais; o latão e o cromo escovado entregam o brilho e o requinte que seu lar merece. Da cozinha aos banheiros, oferecemos agilidade no fornecimento e excelência em cada detalhe.
+                    </p>
+                </div>
+                <div>
+                    <div class="manifest-card">
+                        <h4>Compromisso Nantes Metais</h4>
+                        <ul>
+                            <li><strong>Atacado e Varejo:</strong> Condições especiais para construtoras, arquitetos, instaladores e cliente final.</li>
+                            <li><strong>Envio para todo o Brasil:</strong> Logística ágil e embalagens protegidas contra riscos.</li>
+                            <li><strong>Orçamento sem custo:</strong> Atendimento direto pelo WhatsApp com auxílio técnico para sua obra.</li>
+                            <li><strong>Garantia e Procedência:</strong> Produtos com cartuchos cerâmicos e ligas nobres resistentes à oxidação.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="./index.html">
+                        <img src="/assets/images/nantes-metais-logo.png" alt="Nantes Metais e Acessórios" style="height: 52px; width: auto; object-fit: contain; filter: brightness(0) invert(1);">
+                    </a>
+                    <p>Acabamentos de cozinha, pias, torneiras, chuveiros e ralos feitos para o uso de todo dia, sem perder a elegância.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Linhas de Produtos</h5>
+                    <ul>
+                        <li><a href="javascript:void(0)" onclick="filterCategory('Torneiras')">Torneiras Gourmet & Banheiro</a></li>
+                        <li><a href="javascript:void(0)" onclick="filterCategory('Chuveiros')">Chuveiros de Alto Padrão</a></li>
+                        <li><a href="javascript:void(0)" onclick="filterCategory('Pias & Cubas')">Pias & Cubas Inox</a></li>
+                        <li><a href="javascript:void(0)" onclick="filterCategory('Ralos')">Ralos Ocultos & Lineares</a></li>
+                        <li><a href="javascript:void(0)" onclick="filterCategory('Acessórios')">Kits de Acessórios</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Orçamentos & Contato</h5>
+                    <ul>
+                        <li><a href="https://wa.me/5511999999999?text=Ol%C3%A1%20Nantes%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20sem%20custo." target="_blank">Pedir Orçamento via WhatsApp</a></li>
+                        <li><a href="https://www.instagram.com/nantesecommerce?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw==" target="_blank">Instagram @nantesecommerce</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 Nantes Metais & Acabamentos. Todos os direitos reservados.</span>
+                <span>Qualidade e agilidade que seu lar merece &bull; Atacado e Varejo</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Bag Slide-Over Drawer -->
+    <div class="bag-drawer-overlay" id="bag-overlay" onclick="toggleBagDrawer()"></div>
+    <div class="bag-drawer" id="bag-drawer">
+        <div class="bag-header">
+            <h3>Sua Lista de Orçamento</h3>
+            <button class="bag-close" onclick="toggleBagDrawer()">&times;</button>
+        </div>
+        <div class="bag-body" id="bag-items-list">
+            <!-- Items injected by JS -->
+        </div>
+        <div class="bag-footer">
+            <div class="bag-total-row">
+                <span>Valor Estimado:</span>
+                <span class="bag-total-price" id="bag-total-val">R$ 0,00</span>
+            </div>
+            <button class="btn-primary" style="width: 100%; text-align: center;" onclick="checkoutWhatsApp()">
+                Solicitar Orçamento via WhatsApp &rarr;
+            </button>
+            <p style="text-align: center; font-size: 11px; color: #8e959d; margin-top: 10px;">
+                Atendimento rápido para atacado e varejo com envio nacional
+            </p>
+        </div>
+    </div>
+
+    <!-- Quick Search Modal -->
+    <div class="search-modal-overlay" id="search-modal" onclick="closeSearchOnOverlay(event)">
+        <div class="search-modal-card">
+            <div class="search-input-wrap">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--color-latao);"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                <input type="text" id="modal-search-input" placeholder="Buscar por torneiras, chuveiros, pias, ralos..." oninput="handleInstantSearch(this.value)">
+                <button type="button" onclick="closeSearchModal()" style="background: none; border: none; font-size: 22px; cursor: pointer; color: #94a3b8;">&times;</button>
+            </div>
+            <div class="search-results-list" id="search-results-list">
+                <div style="text-align: center; color: #8e959d; padding: 24px; font-size: 13.5px;">Digite para pesquisar em nosso catálogo de acabamentos...</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <span id="toast-text">Item adicionado à lista de orçamento</span>
+    </div>
+
+    <!-- Application Script -->
+    <script>
+        // Shopping Bag / Budget State
+        let cart = [];
+        let allProducts = [];
+
+        // Sticky Header Effect
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 30) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Load public catalog
+        async function loadProducts() {
+            try {
+                const res = await fetch('/products.json');
+                if (!res.ok) throw new Error('Catálogo indisponível');
+                const data = await res.json();
+                allProducts = data.filter(p => p.active !== false);
+                renderCatalog(allProducts);
+            } catch (e) {
+                console.error(e);
+                renderCatalog([]);
+            }
+        }
+
+        // Render Dynamic Catalog Products
+        function renderCatalog(items) {
+            const grid = document.getElementById('catalog-products-grid');
+            if (!grid) return;
+
+            if (!items || items.length === 0) {
+                grid.innerHTML = '<div style="grid-column: 1/-1; text-align: center; padding: 48px; color: #8e959d;">Nenhum acabamento encontrado nesta categoria.</div>';
+                return;
+            }
+
+            grid.innerHTML = items.map(p => {
+                const priceFormatted = Number(p.promoPrice || p.price).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+                const badge = p.badge || (p.category === 'Torneiras' ? 'monocomando' : 'acabamento fino');
+                const installments = p.installments || '3x sem juros';
+                const imgSrc = p.image || '/assets/images/banner-destaque-geral.jpg';
+                
+                return `
+                    <div class="product-card">
+                        <div class="product-hex-wrapper">
+                            <div class="product-hex">
+                                <img src="${imgSrc}" alt="${p.name}" onerror="this.src='/assets/images/banner-destaque-geral.jpg'">
+                            </div>
+                            <button class="product-quick-add" onclick="addToCart('${p.id}', '${escapeHtml(p.name)}', ${p.promoPrice || p.price}, '${imgSrc}')">
+                                Pedir Orçamento
+                            </button>
+                        </div>
+                        <span class="product-badge-tag">${escapeHtml(badge)}</span>
+                        <h3 class="product-title">${escapeHtml(p.name)}</h3>
+                        <div class="product-price">${priceFormatted}</div>
+                        <span class="product-installments">${escapeHtml(installments)}</span>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // Filter Category and Scroll to Catalog
+        function filterCategory(cat) {
+            filterCatalogCategory(cat);
+            scrollToCatalog();
+        }
+
+        function filterCatalogCategory(cat) {
+            const btns = document.querySelectorAll('.filter-btn, .cat-strip-item');
+            btns.forEach(b => {
+                const text = b.textContent.trim().toLowerCase();
+                if ((!cat && (text === 'todos' || text === 'todas')) || text === cat.toLowerCase()) {
+                    b.classList.add('active');
+                } else {
+                    b.classList.remove('active');
+                }
+            });
+
+            if (!cat) {
+                renderCatalog(allProducts);
+            } else {
+                const filtered = allProducts.filter(p => {
+                    const pCat = (p.category || '').toLowerCase();
+                    const pName = (p.name || '').toLowerCase();
+                    const target = cat.toLowerCase();
+                    return pCat.includes(target) || pName.includes(target);
+                });
+                renderCatalog(filtered);
+            }
+        }
+
+        function scrollToCatalog() {
+            const el = document.getElementById('catalogo');
+            if (el) el.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function scrollToManifest() {
+            const el = document.getElementById('sobre');
+            if (el) el.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Shopping Bag / Budget Management
+        function toggleBagDrawer() {
+            const drawer = document.getElementById('bag-drawer');
+            const overlay = document.getElementById('bag-overlay');
+            drawer.classList.toggle('active');
+            overlay.classList.toggle('active');
+        }
+
+        function addToCart(id, name, price, image) {
+            const existing = cart.find(item => item.id === id);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ id, name, price, image, qty: 1 });
+            }
+            updateCartUI();
+            showToast(`"${name}" adicionado ao orçamento!`);
+            
+            // Open drawer
+            const drawer = document.getElementById('bag-drawer');
+            const overlay = document.getElementById('bag-overlay');
+            if (!drawer.classList.contains('active')) {
+                drawer.classList.add('active');
+                overlay.classList.add('active');
+            }
+        }
+
+        function removeFromCart(id) {
+            cart = cart.filter(item => item.id !== id);
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const counter = document.getElementById('cart-counter');
+            const list = document.getElementById('bag-items-list');
+            const totalEl = document.getElementById('bag-total-val');
+
+            const totalCount = cart.reduce((acc, item) => acc + item.qty, 0);
+            counter.textContent = totalCount;
+
+            const totalValue = cart.reduce((acc, item) => acc + (item.price * item.qty), 0);
+            totalEl.textContent = totalValue.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+
+            if (cart.length === 0) {
+                list.innerHTML = `
+                    <div style="text-align: center; padding: 48px 16px; color: #8e959d;">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin-bottom: 12px; opacity: 0.5;"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                        <p style="font-size: 14px;">Sua lista de orçamento está vazia.</p>
+                        <p style="font-size: 12px; margin-top: 6px;">Escolha os acabamentos e solicite um orçamento direto.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            list.innerHTML = cart.map(item => `
+                <div class="bag-item">
+                    <div class="bag-item-img">
+                        <img src="${item.image || '/assets/images/banner-destaque-geral.jpg'}" alt="${escapeHtml(item.name)}">
+                    </div>
+                    <div class="bag-item-info">
+                        <div class="bag-item-title">${escapeHtml(item.name)}</div>
+                        <div class="bag-item-price">${item.qty}x ${Number(item.price).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' })}</div>
+                        <button class="bag-item-remove" onclick="removeFromCart('${item.id}')">remover</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // WhatsApp Checkout
+        function checkoutWhatsApp() {
+            if (cart.length === 0) {
+                alert('Sua lista de orçamento está vazia. Adicione ao menos um item!');
+                return;
+            }
+
+            let msg = `Olá Nantes Metais, gostaria de solicitar um orçamento sem custo para os seguintes acabamentos:
+
+`;
+            cart.forEach((item, idx) => {
+                const subtotal = item.qty * item.price;
+                msg += `${idx + 1}. ${item.name} - Qtd: ${item.qty} (Subtotal: ${subtotal.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' })})
+`;
+            });
+
+            const total = cart.reduce((acc, item) => acc + (item.price * item.qty), 0);
+            msg += `
+*Total Estimado:* ${total.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' })}
+`;
+
+
+            msg += `
+Aguardo retorno sobre prazos de entrega e condições para atacado/varejo. Obrigado!`;
+            
+            const encoded = encodeURIComponent(msg);
+            window.open(`https://wa.me/5511999999999?text=${encoded}`, '_blank');
+        }
+
+        // Search Modal Handlers
+        function openSearchModal() {
+            const modal = document.getElementById('search-modal');
+            modal.style.display = 'block';
+            const input = document.getElementById('modal-search-input');
+            setTimeout(() => input.focus(), 100);
+        }
+
+        function closeSearchModal() {
+            document.getElementById('search-modal').style.display = 'none';
+        }
+
+        function closeSearchOnOverlay(e) {
+            if (e.target.id === 'search-modal') closeSearchModal();
+        }
+
+        function handleInstantSearch(term) {
+            const results = document.getElementById('search-results-list');
+            const q = (term || '').trim().toLowerCase();
+
+            if (!q) {
+                results.innerHTML = '<div style="text-align: center; color: #8e959d; padding: 24px; font-size: 13.5px;">Digite para pesquisar em nosso catálogo de acabamentos...</div>';
+                return;
+            }
+
+            const matches = allProducts.filter(p => 
+                (p.name || '').toLowerCase().includes(q) || 
+                (p.category || '').toLowerCase().includes(q) ||
+                (p.description || '').toLowerCase().includes(q)
+            );
+
+            if (matches.length === 0) {
+                results.innerHTML = '<div style="text-align: center; color: #8e959d; padding: 24px; font-size: 13.5px;">Nenhum acabamento encontrado com esses termos.</div>';
+                return;
+            }
+
+            results.innerHTML = matches.map(p => {
+                const priceFormatted = Number(p.promoPrice || p.price).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+                return `
+                    <div style="display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid rgba(185,188,194,0.3); gap: 14px;">
+                        <div style="display: flex; align-items: center; gap: 14px;">
+                            <div style="width: 44px; height: 50px; clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); background: #1F3350; flex-shrink: 0;">
+                                <img src="${p.image || '/assets/images/banner-destaque-geral.jpg'}" style="width:100%; height:100%; object-fit:cover;">
+                            </div>
+                            <div>
+                                <h4 style="font-size: 14px; font-weight: 500; color: var(--color-navy);">${escapeHtml(p.name)}</h4>
+                                <span style="font-size: 12px; color: var(--color-latao); font-weight: 600;">${priceFormatted}</span>
+                            </div>
+                        </div>
+                        <button class="btn-primary" style="padding: 7px 16px; font-size: 11px;" onclick="addToCart('${p.id}', '${escapeHtml(p.name)}', ${p.promoPrice || p.price}, '${p.image || '/assets/images/banner-destaque-geral.jpg'}'); closeSearchModal();">
+                            + Orçamento
+                        </button>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // Toast Feedback
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            const text = document.getElementById('toast-text');
+            text.textContent = msg;
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 3200);
+        }
+
+        function escapeHtml(str) {
+            return (str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+        }
+
+        // Initialize on Load
+        window.addEventListener('DOMContentLoaded', () => {
+            loadProducts();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 100" fill="none">
+  <!-- Hexagon Icon -->
+  <polygon points="50,8 86,29 86,71 50,92 14,71 14,29" stroke="#1F3350" stroke-width="3" stroke-linejoin="miter" fill="none"/>
+  <!-- Droplets -->
+  <path d="M14 43c-3.2 4.6-5 7.6-5 10.4a5 5 0 0 0 10 0C19 50.6 17.2 47.6 14 43z" fill="#525659"/>
+  <path d="M86 43c-3.2 4.6-5 7.6-5 10.4a5 5 0 0 0 10 0C91 50.6 89.2 47.6 86 43z" fill="#525659"/>
+  <!-- Stylized Geometric N -->
+  <path d="M32 67V31l34 36M32 39l31 33M68 28v39" stroke="#1F3350" stroke-width="4" stroke-linecap="square"/>
+  <path d="M32 47l15-10" stroke="#1F3350" stroke-width="3.8" stroke-linecap="square"/>
+  <!-- Brand Text -->
+  <text x="104" y="60" font-family="Georgia, 'Times New Roman', serif" font-size="50" font-weight="400" letter-spacing="1" fill="#525659">Nantes</text>
+  <text x="150" y="81" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" letter-spacing="0.4" fill="#1F3350">Metais e Acessórios</text>
+</svg>
